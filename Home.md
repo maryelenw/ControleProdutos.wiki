@@ -1,11 +1,11 @@
 # Trabalho de Programação Web - Controle Produtos
 
 Pré-requisitos:
-Tela de Login
-Campos: Login e senha
+* Tela de Login: Campos: Login e senha
 Ações: Logar, Limpar, Cadastrar novo usuário
 Mensagem: Caso de login ou senha inválido informar a mensagem
-Cadastro de usuário, Campos: 
+
+* Cadastro de usuário, Campos: 
 Login, Senha, Confirmar senha, Nome, Data de nascimento, Idade (somente leitura), Sexo, CEP, Logradouro, Número, Complemento, Cidade, UF. Campos Obrigatórios (Login, senha, confirmar senha, Data de nascimento, Sexo, CEP)
 Regras:
 * Campos com deverão ser sinalizados como *
